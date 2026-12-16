@@ -1,0 +1,15 @@
+[project]
+name = "hello"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "black>=26.12.0",
+    "dotenv>=0.9.9",
+    "isort>=9.0.2",
+    "langchain-google>=0.1.1",
+    "langchain-google-genai>=4.6.0",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.10",
+]
