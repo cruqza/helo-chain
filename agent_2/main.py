@@ -22,5 +22,7 @@ def main():
     result = agent.invoke({"messages":[HumanMessage(content="What is the wethear in Tokyo")]})
     print(result["messages"][-1].text)
 
+
+
 if __name__ == "__main__":
     main()
